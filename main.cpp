@@ -69,7 +69,7 @@ int main(){
     std::getline(std::cin,x);
     std::string PythonCommand  = "python Classifier.py ";
     PythonCommand.append(value.string());
-    PythonCommand.append("\ContentPool");
+    PythonCommand.append(R"(\ContentPool)");
     std::cout << PythonCommand;
     std::system(PythonCommand.c_str());
 
