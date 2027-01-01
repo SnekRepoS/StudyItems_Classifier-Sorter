@@ -1,59 +1,59 @@
-Calculus,Discrete Mathematics,Linear Algebra,Probability and Statistics,Numerical Methods,Physics and Electronics,Programming,Object Oriented Programming,Data Structures and Algorithms,Computer Architecture,Operating Systems,Compilers and Languages,Software Engineering,Databases,Web and Mobile Development,AI and Machine Learning,NLP and Information Retrieval,Computer Graphics,Image Processing
-limits,propositional logic,systems of linear equations,sample space,floating point error,kinematics,variables,classes,arrays,number systems,processes,syntax and BNF,software life cycle,ER diagram,HTML,intelligent agents,tokenization,rasterization,sampling and quantization
-continuity,predicate logic,Gaussian elimination,conditional probability,bisection method,Newton's laws,data types,objects,linked lists,binary arithmetic,threads,semantics,waterfall,relational model,CSS,state space search,n-gram language models,Bresenham line algorithm,histogram equalization
-derivatives,sets,matrices,Bayes theorem,Newton-Raphson,work and energy,operators,constructors,stacks,logic gates,CPU scheduling,names binding and scope,agile,relational algebra,JavaScript,uninformed search,part-of-speech tagging,midpoint circle,spatial filtering
-chain rule,relations,matrix multiplication,random variables,secant method,momentum,input and output,destructors,queues,Boolean simplification,synchronization,type systems,scrum,SQL,DOM,A* search,parsing,2D transformations,convolution
-implicit differentiation,functions,inverse matrix,expectation,LU decomposition,electric charge,if statements,encapsulation,hash tables,Karnaugh map,semaphores,expressions,requirements engineering,joins,responsive design,heuristics,word embeddings,3D transformations,smoothing
-mean value theorem,proof techniques,determinants,variance,Jacobi iteration,Coulomb's law,loops,inheritance,binary trees,combinational circuits,mutex,subprograms,UML,primary and foreign keys,React,minimax,Word2Vec,projection,sharpening
-optimization problems,mathematical induction,vector spaces,binomial distribution,Gauss-Seidel,electric field,functions,polymorphism,binary search tree,adders,deadlocks,functional programming,software architecture,functional dependencies,Node.js,alpha-beta pruning,named entity recognition,clipping,Fourier transform
-related rates,counting,subspaces,Poisson distribution,interpolation,capacitance,arrays,abstraction,AVL tree,multiplexers,memory management,logic programming,design patterns,normalization,REST API,constraint satisfaction,sentiment analysis,OpenGL,edge detection
-indefinite integrals,permutations and combinations,linear independence,normal distribution,Lagrange polynomial,current and resistance,strings,virtual functions,red-black tree,decoders,paging,lambda calculus,version control,transactions,authentication,knowledge representation,machine translation,shaders,thresholding
-definite integrals,pigeonhole principle,basis and dimension,central limit theorem,numerical integration,magnetic field,flowcharts,interfaces,heaps,flip-flops,segmentation,garbage collection,maintenance,ACID,sessions and cookies,planning,large language models,lighting models,morphological operations
-fundamental theorem of calculus,recurrence relations,rank,confidence intervals,Simpson rule,induction,pseudocode,operator overloading,priority queue,registers,page replacement,lexical analysis,feasibility study,indexing,Android,supervised learning,inverted index,ray tracing,image segmentation
-integration by parts,graph theory,linear transformations,hypothesis testing,Euler method,semiconductors,debugging,templates,graphs,counters,file systems,regular expressions,requirements gathering,views,iOS,unsupervised learning,Boolean retrieval,Bezier curves,image compression
-trigonometric substitution,trees,eigenvalues,regression,Runge-Kutta,diodes,control structures,exception handling,tries,finite state machines,system calls,syntax analysis,use case diagram,query optimization,Flutter,linear regression,stemming,graphics programming,feature detection
-partial fractions,Boolean algebra,eigenvectors,correlation,numerical analysis,transistors,parameter passing,SOLID principles,B-trees,von Neumann model,OS,LL parsing,data flow diagram,concurrency control,Dart,logistic regression,TF-IDF,OpenGL pipeline,SIFT
-improper integrals,syntax and semantics,diagonalization,statistics,root finding,BJT,recursion,OOP,asymptotic notation,instruction set architecture,operating system concepts,LR parsing,sequence diagram,recovery,Kotlin,SVM,vector space model,vertex shader,HOG
-sequences,truth tables,inner product spaces,probability theory,approximation error,MOSFET,pointers,class,Big O,ALU,process management,semantic analysis,activity diagram,distributed databases,activity lifecycle,KNN,cosine similarity,fragment shader,camera calibration
-infinite series,normal forms,orthogonality,mean median mode,truncation error,amplifiers,structs,classes and objects,master theorem,control unit,process synchronization,symbol table,class diagram,NoSQL,widgets,naive Bayes,precision and recall,Bresenham circle,stereo vision
-convergence tests,natural deduction,Gram-Schmidt,standard deviation,curve fitting,operational amplifier,file handling,class members,divide and conquer,datapath,process scheduling algorithms,intermediate code generation,system design,MongoDB,layouts,random forest,PageRank,DDA line algorithm,optical flow
-power series,resolution,least squares,probability distributions,Newton interpolation,Ohm's law,dynamic memory allocation,access modifiers,merge sort,pipelining,round robin,code optimization,prototyping,stored procedures,state management,overfitting,NLP,polygon filling,object detection
-Taylor series,first order logic,singular value decomposition,Bayes rule,divided differences,Kirchhoff's laws,modular design,public private protected,quick sort,hazards,FCFS,code generation,SDLC,triggers,local storage,regularization,text processing,scan conversion,semantic segmentation
-Maclaurin series,soundness,Jordan form,sampling distribution,trapezoidal rule,RC circuits,programming basics,method overriding,dynamic programming,cache memory,deadlock,compiler design,software process models,object-relational databases,web programming,cross-validation,text classification,translation rotation scaling,face recognition
-polar coordinates,completeness,quadratic forms,estimation,iterative methods,physics,C++ introduction,method overloading,greedy algorithms,memory hierarchy,banker's algorithm,lexer,functional and nonfunctional requirements,sharding,mobile apps,PCA,language models,viewing transformation,tracking
-volumes of revolution,unification,Cayley-Hamilton theorem,t-test,numerical differentiation,electricity and magnetism,for loop,friend functions,backtracking,virtual memory,producer consumer problem,scanner,SRS document,database systems,frontend,perceptron,stop words,textures,digital image processing
-vectors,Godel incompleteness,linear algebra,chi-square test,fixed point iteration,electric potential,while loop,static members,BFS,RISC vs CISC,multithreading,parser,agile development,DBMS,backend,multilayer perceptron,lemmatization,,image enhancement
-partial derivatives,discrete math,matrix operations,ANOVA,,Gauss law,switch case,abstract class,DFS,I/O and interrupts,disk scheduling,parsing tables,use cases,entity relationship diagram,HTML forms,backpropagation,bag of words,,intensity transformations
-gradient,propositions,matrix inverse,statistical inference,,voltage,variables and data types,inheritance types,Dijkstra,addressing modes,kernel,LL(1) grammar,UML diagrams,ERD mapping,CSS flexbox,activation functions,search engines,,image filtering
-directional derivative,logical equivalence,determinant of a matrix,,,resistors,function calls,UML class relationships,minimum spanning tree,MOV instruction,,LALR,DFD,SQL queries,JavaScript functions,CNN,indexing documents,,median filter
-Lagrange multipliers,quantifiers,eigen values,,,capacitors,pass by reference,,knapsack problem,arithmetic instructions,,first and follow sets,system analysis,SELECT statement,PHP,RNN,query processing,,Gaussian filter
-double integrals,set theory,eigen vectors,,,inductors,arrays and strings,,amortized analysis,jumps and loops,,abstract syntax tree,coupling and cohesion,group by,HTTP requests,LSTM,text mining,,Sobel operator
-triple integrals,equivalence relations,eigenvalue decomposition,,,circuit analysis,pointers and memory,,network flow,stack operations,,three address code,software maintenance,relational schema,Flutter widgets,transformers,,,Canny edge detector
-line integrals,induction proof,SVD,,,PN junction,recursive functions,,Ford-Fulkerson,procedures,,type checking,,1NF 2NF 3NF BCNF,stateful widget,attention,,,Otsu thresholding
-surface integrals,combinatorics,linear mapping,,,transistor biasing,file input output,,approximation algorithms,interrupts,,programming paradigms,,database design,Android studio,dropout,,,frequency domain filtering
-Green's theorem,graph coloring,span,,,op-amp,,,randomized algorithms,x86,,BNF grammar,,transaction management,,GANs,,,erosion and dilation
-Stokes theorem,Euler and Hamiltonian paths,null space,,,motion and forces,,,string matching,MIPS,,top down parsing,,concurrency control in databases,,autoencoders,,,color models
-divergence theorem,modular arithmetic,orthogonal projection,,,,,,KMP,microcontrollers,,bottom up parsing,,,,AI,,,image restoration
-first order ODE,lattices,row echelon form,,,,,,computational geometry,Arduino,,recursive descent parser,,,,ML,,,noise removal
-separable equations,,,,,,,,linear programming rounding,GPIO,,shift reduce parsing,,,,search algorithms in AI,,,
-exact equations,,,,,,,,online algorithms,timers,,,,,,A star search,,,
-linear ODE,,,,,,,,data structures,ADC,,,,,,classification models,,,
-second order ODE,,,,,,,,algorithm analysis,PWM,,,,,,regression models,,,
-Laplace transform,,,,,,,,time complexity,serial communication,,,,,,model training,,,
-systems of ODE,,,,,,,,space complexity of algorithms,real-time operating system,,,,,,neural networks,,,
-series solutions,,,,,,,,sorting algorithms,sensors and actuators,,,,,,decision tree learning,,,
-Fourier series,,,,,,,,searching,computer organization,,,,,,clustering algorithms,,,
-boundary value problems,,,,,,,,binary search,CPU design,,,,,,bias and variance,,,
-calculus,,,,,,,,hashing,processor,,,,,,confusion matrix,,,
-limit of a function,,,,,,,,linked list,instruction cycle,,,,,,,,,
-derivative rules,,,,,,,,stack and queue,machine instructions,,,,,,,,,
-differentiation,,,,,,,,tree traversal,cache mapping,,,,,,,,,
-integration techniques,,,,,,,,graph algorithms,memory organization,,,,,,,,,
-integrals,,,,,,,,shortest path,pipeline hazards,,,,,,,,,
-series convergence,,,,,,,,DP,logic circuits,,,,,,,,,
-differential equation,,,,,,,,greedy method,K-map,,,,,,,,,
-ODE,,,,,,,,,sequential circuits,,,,,,,,,
-multivariable calculus,,,,,,,,,assembly programming,,,,,,,,,
-vector calculus,,,,,,,,,microprocessor 8086,,,,,,,,,
-L'Hopital rule,,,,,,,,,,,,,,,,,,
-area under curve,,,,,,,,,,,,,,,,,,
+Calculus,Discrete Mathematics,Linear Algebra,Probability and Statistics,Numerical Methods,Physics and Electronics,Programming,Object Oriented Programming,Data Structures and Algorithms,Computer Architecture,Operating Systems,Computer Networks,Databases,AI and Machine Learning,Computer Graphics,Image Processing
+limits,propositional logic,systems of linear equations,sample space,floating point error,kinematics,variables,classes,arrays,number systems,processes,OSI model,ER diagram,intelligent agents,rasterization,sampling and quantization
+continuity,predicate logic,Gaussian elimination,conditional probability,bisection method,Newton's laws,data types,objects,linked lists,binary arithmetic,threads,TCP/IP,relational model,state space search,Bresenham line algorithm,histogram equalization
+derivatives,sets,matrices,Bayes theorem,Newton-Raphson,work and energy,operators,constructors,stacks,logic gates,CPU scheduling,physical layer,relational algebra,uninformed search,midpoint circle,spatial filtering
+chain rule,relations,matrix multiplication,random variables,secant method,momentum,input and output,destructors,queues,Boolean simplification,synchronization,data link layer,SQL,A* search,2D transformations,convolution
+implicit differentiation,functions,inverse matrix,expectation,LU decomposition,electric charge,if statements,encapsulation,hash tables,Karnaugh map,semaphores,error detection,joins,heuristics,3D transformations,smoothing
+mean value theorem,proof techniques,determinants,variance,Jacobi iteration,Coulomb's law,loops,inheritance,binary trees,combinational circuits,mutex,Ethernet,primary and foreign keys,minimax,projection,sharpening
+optimization problems,mathematical induction,vector spaces,binomial distribution,Gauss-Seidel,electric field,functions,polymorphism,binary search tree,adders,deadlocks,IP addressing,functional dependencies,alpha-beta pruning,clipping,Fourier transform
+related rates,counting,subspaces,Poisson distribution,interpolation,capacitance,arrays,abstraction,AVL tree,multiplexers,memory management,subnetting,normalization,constraint satisfaction,OpenGL,edge detection
+indefinite integrals,permutations and combinations,linear independence,normal distribution,Lagrange polynomial,current and resistance,strings,virtual functions,red-black tree,decoders,paging,routing,transactions,knowledge representation,shaders,thresholding
+definite integrals,pigeonhole principle,basis and dimension,central limit theorem,numerical integration,magnetic field,flowcharts,interfaces,heaps,flip-flops,segmentation,TCP,ACID,planning,lighting models,morphological operations
+fundamental theorem of calculus,recurrence relations,rank,confidence intervals,Simpson rule,induction,pseudocode,operator overloading,priority queue,registers,page replacement,UDP,indexing,supervised learning,ray tracing,image segmentation
+integration by parts,graph theory,linear transformations,hypothesis testing,Euler method,semiconductors,debugging,templates,graphs,counters,file systems,DNS,views,unsupervised learning,Bezier curves,image compression
+trigonometric substitution,trees,eigenvalues,regression,Runge-Kutta,diodes,control structures,exception handling,tries,finite state machines,system calls,HTTP,query optimization,linear regression,graphics programming,feature detection
+partial fractions,Boolean algebra,eigenvectors,correlation,numerical analysis,transistors,parameter passing,SOLID principles,B-trees,von Neumann model,OS,congestion control,concurrency control,logistic regression,OpenGL pipeline,SIFT
+improper integrals,syntax and semantics,diagonalization,statistics,root finding,BJT,recursion,OOP,asymptotic notation,instruction set architecture,operating system concepts,entropy,recovery,SVM,vertex shader,HOG
+sequences,truth tables,inner product spaces,probability theory,approximation error,MOSFET,pointers,class,Big O,ALU,process management,mutual information,distributed databases,KNN,fragment shader,camera calibration
+infinite series,normal forms,orthogonality,mean median mode,truncation error,amplifiers,structs,classes and objects,master theorem,control unit,process synchronization,source coding,NoSQL,naive Bayes,Bresenham circle,stereo vision
+convergence tests,natural deduction,Gram-Schmidt,standard deviation,curve fitting,operational amplifier,file handling,class members,divide and conquer,datapath,process scheduling algorithms,Huffman coding,MongoDB,random forest,DDA line algorithm,optical flow
+power series,resolution,least squares,probability distributions,Newton interpolation,Ohm's law,dynamic memory allocation,access modifiers,merge sort,pipelining,round robin,channel capacity,stored procedures,overfitting,polygon filling,object detection
+Taylor series,first order logic,singular value decomposition,Bayes rule,divided differences,Kirchhoff's laws,modular design,public private protected,quick sort,hazards,FCFS,noisy channel,triggers,regularization,scan conversion,semantic segmentation
+Maclaurin series,soundness,Jordan form,sampling distribution,trapezoidal rule,RC circuits,programming basics,method overriding,dynamic programming,cache memory,deadlock,error correcting codes,object-relational databases,cross-validation,translation rotation scaling,face recognition
+polar coordinates,completeness,quadratic forms,estimation,iterative methods,physics,C++ introduction,method overloading,greedy algorithms,memory hierarchy,banker's algorithm,Hamming code,sharding,PCA,viewing transformation,tracking
+volumes of revolution,unification,Cayley-Hamilton theorem,t-test,numerical differentiation,electricity and magnetism,for loop,friend functions,backtracking,virtual memory,producer consumer problem,data compression,database systems,perceptron,textures,digital image processing
+vectors,Godel incompleteness,linear algebra,chi-square test,fixed point iteration,electric potential,while loop,static members,BFS,RISC vs CISC,multithreading,networking,DBMS,multilayer perceptron,,image enhancement
+partial derivatives,discrete math,matrix operations,ANOVA,,Gauss law,switch case,abstract class,DFS,I/O and interrupts,disk scheduling,network layers,entity relationship diagram,backpropagation,,intensity transformations
+gradient,propositions,matrix inverse,statistical inference,,voltage,variables and data types,inheritance types,Dijkstra,addressing modes,kernel,network topology,ERD mapping,activation functions,,image filtering
+directional derivative,logical equivalence,determinant of a matrix,,,resistors,function calls,UML class relationships,minimum spanning tree,MOV instruction,,network protocols,SQL queries,CNN,,median filter
+Lagrange multipliers,quantifiers,eigen values,,,capacitors,pass by reference,,knapsack problem,arithmetic instructions,,IPv4,SELECT statement,RNN,,Gaussian filter
+double integrals,set theory,eigen vectors,,,inductors,arrays and strings,,amortized analysis,jumps and loops,,IPv6,group by,LSTM,,Sobel operator
+triple integrals,equivalence relations,eigenvalue decomposition,,,circuit analysis,pointers and memory,,network flow,stack operations,,routing algorithms,relational schema,transformers,,Canny edge detector
+line integrals,induction proof,SVD,,,PN junction,recursive functions,,Ford-Fulkerson,procedures,,subnet mask,1NF 2NF 3NF BCNF,attention,,Otsu thresholding
+surface integrals,combinatorics,linear mapping,,,transistor biasing,file input output,,approximation algorithms,interrupts,,switching,database design,dropout,,frequency domain filtering
+Green's theorem,graph coloring,span,,,op-amp,,,randomized algorithms,x86,,MAC address,transaction management,GANs,,erosion and dilation
+Stokes theorem,Euler and Hamiltonian paths,null space,,,motion and forces,,,string matching,MIPS,,sliding window protocol,concurrency control in databases,autoencoders,,color models
+divergence theorem,modular arithmetic,orthogonal projection,,,,,,KMP,microcontrollers,,application layer,,AI,,image restoration
+first order ODE,lattices,row echelon form,,,,,,computational geometry,Arduino,,transport layer,,ML,,noise removal
+separable equations,,,,,,,,linear programming rounding,GPIO,,sockets,,search algorithms in AI,,
+exact equations,,,,,,,,online algorithms,timers,,,,A star search,,
+linear ODE,,,,,,,,data structures,ADC,,,,classification models,,
+second order ODE,,,,,,,,algorithm analysis,PWM,,,,regression models,,
+Laplace transform,,,,,,,,time complexity,serial communication,,,,model training,,
+systems of ODE,,,,,,,,space complexity of algorithms,real-time operating system,,,,neural networks,,
+series solutions,,,,,,,,sorting algorithms,sensors and actuators,,,,decision tree learning,,
+Fourier series,,,,,,,,searching,computer organization,,,,clustering algorithms,,
+boundary value problems,,,,,,,,binary search,CPU design,,,,bias and variance,,
+calculus,,,,,,,,hashing,processor,,,,confusion matrix,,
+limit of a function,,,,,,,,linked list,instruction cycle,,,,,,
+derivative rules,,,,,,,,stack and queue,machine instructions,,,,,,
+differentiation,,,,,,,,tree traversal,cache mapping,,,,,,
+integration techniques,,,,,,,,graph algorithms,memory organization,,,,,,
+integrals,,,,,,,,shortest path,pipeline hazards,,,,,,
+series convergence,,,,,,,,DP,logic circuits,,,,,,
+differential equation,,,,,,,,greedy method,K-map,,,,,,
+ODE,,,,,,,,,sequential circuits,,,,,,
+multivariable calculus,,,,,,,,,assembly programming,,,,,,
+vector calculus,,,,,,,,,microprocessor 8086,,,,,,
+L'Hopital rule,,,,,,,,,,,,,,,
+area under curve,,,,,,,,,,,,,,,

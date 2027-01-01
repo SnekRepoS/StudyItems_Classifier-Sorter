@@ -30,9 +30,15 @@ std::filesystem::path QuickPath(bool wantInput = false){
 }
 
 void CheckFolderPathValidation(std::filesystem::path FolderPath){
+    std::cout << FolderPath;
     if(std::filesystem::is_directory(FolderPath)){
-        std::cout << "filePath is valid , preparing enviorment";
-        std::filesystem::create_directory(FolderPath.string().append("\\ContentPool"));
+        std::cout << "\nfilePath is valid , preparing enviorment";
+        FolderPath.append(FolderPath.string().append("\\ContentPool"));
+        if(!std::filesystem::is_directory(FolderPath)){
+            std::filesystem::create_directory(FolderPath);
+        }else{
+            std::cout << "\nContentPool already exists, skipping initialization";
+        }
     }
 }
 
@@ -54,10 +60,18 @@ int main(){
     }while(!ValidateSelect);
     std::cin.ignore(std::numeric_limits<std::streamsize>::max(),'\n');
 
-
     auto value = (Selection == 'y' ? QuickPath(true) : QuickPath(false));
     
     CheckFolderPathValidation(value);
+
+    std::cout << "\nplease start adding all the lecture's contents to the ContentPool Folder\nwhen ready, press enter";
+    std::string x;
+    std::getline(std::cin,x);
+    std::string PythonCommand  = "python Classifier.py ";
+    PythonCommand.append(value.string());
+    PythonCommand.append("\ContentPool");
+    std::cout << PythonCommand;
+    std::system(PythonCommand.c_str());
 
     return 0;
 }
